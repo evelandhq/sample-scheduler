@@ -1,5 +1,6 @@
-import { defineAgent } from "eve";
+import { defineAgent } from 'eve';
+import { deepSeek } from '@ai-sdk/deepseek';
 
 export default defineAgent({
-  model: "anthropic/claude-sonnet-5",
+  model: deepSeek('deepseek-v4-flash'),
 });
