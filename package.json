@@ -13,10 +13,11 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@vercel/connect": "0.2.2",
-    "@ai-sdk/deepseek": "^3.0.7",
-    "ai": "^7.0.26",
-    "eve": "^0.24.3",
+    "@ai-sdk/deepseek": "^3.0.24",
+    "@vercel/connect": "0.6.1",
+    "ai": "^7.0.56",
+    "eve": "^0.31.1",
+    "eveland": "^0.3.0",
     "zod": "4.4.3"
   },
   "devDependencies": {
@@ -24,7 +25,7 @@
     "typescript": "7.0.2"
   },
   "overrides": {
-    "ai": "^7.0.26"
+    "ai": "^7.0.56"
   },
   "engines": {
     "node": "24.x"
